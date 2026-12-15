@@ -6,6 +6,27 @@ AtliQ hardware, a brick and mortar business specializing in hardware goods, is f
 
 <img width="1271" height="744" alt="Screenshot 2025-07-17 230501" src="https://github.com/user-attachments/assets/eae7ae24-8917-46f4-9323-2378898ced2a" />
 
+## Tech Used
+
+- **MySQL**: imported the sales database and wrote queries for first insights
+- **Power BI**: Power Query for cleaning, data modeling, DAX measures and interactive dashboards
+
+## Files in This Repo
+
+| File | What it is |
+|---|---|
+| `Sales Insight.pbix` | The Power BI report (open it in Power BI Desktop) |
+| `Sales Insight Dashboard.pdf` | PDF export of the dashboards, if you don't have Power BI |
+| `db_dump_version_2_main.sql` | The main sales database dump |
+| `db_dump_without_ProfitMarginColumns.sql` | An earlier version of the database, without the profit margin columns |
+| `Sales_db_Initial_Insights.sql` | SQL queries used for the first analysis |
+
+## How to Run
+
+1. Import `db_dump_version_2_main.sql` into MySQL.
+2. Open `Sales Insight.pbix` in Power BI Desktop.
+3. If asked, point the data source to your local MySQL database and refresh.
+
 ## Solution Approach:
 
 To address the problem statement, the following approach was used:
@@ -33,8 +54,9 @@ The third type of dashboard, "Performance Insights," focused on analyzing the pe
 
 Each dashboard was designed to be interactive, allowing users to filter and drill down into specific dimensions or time periods of interest.
 
-##<img width="1269" height="735" alt="Screenshot 2025-07-17 230512" src="https://github.com/user-attachments/assets/2585b28f-acd3-4b79-990e-75be99f1c8a7" />
-Expected Outcome:
+<img width="1269" height="735" alt="Screenshot 2025-07-17 230512" src="https://github.com/user-attachments/assets/2585b28f-acd3-4b79-990e-75be99f1c8a7" />
+
+## Expected Outcome:
 By implementing the above solution approach, AtliQ hardware expects to achieve the following outcomes:
 
    * Enhanced Data Analysis: The connection between the SQL database and Power BI enables real-time or near-real-time analysis of the sales trend. The solution provides users with the ability to explore and analyze data more efficiently, leading to better insights and understanding.
